@@ -9,8 +9,8 @@ This program:
 - Displays the result of each operation on the screen
 - Handles division by zero safely
 
-- ## Task 2: Personalized Greeting
+ ## Task 2: Personalized Greeting
 This program:
-- Takes the user's first name and last name as input
-- Combines them into a full name
-- Prints a personalized greeting message
+1. Takes the user's first name and last name as input
+2. Combines them into a full name
+3. Prints a personalized greeting message
