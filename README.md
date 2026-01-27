@@ -1,4 +1,4 @@
-##  Task 1: Basic Mathematical Operations
+## Task 1: Basic Mathematical Operations
 This program:
 - Takes two numbers as input from the user
 - Performs:
